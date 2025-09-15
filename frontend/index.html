@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestión ISO 9001</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="login-container">
+    <h2>Login</h2>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Usuario" required><br>
+      <input type="password" id="password" placeholder="Contraseña" required><br>
+      <button type="submit">Ingresar</button>
+    </form>
+    <div id="login-error" style="color:red;display:none;"></div>
+  </div>
+
+  <div id="main-container" style="display:none;">
+    <h1>Sistema de Gestión ISO 9001</h1>
+    <button onclick="showRegistroEmpresa()">Registro de Empresa</button>
+    <button onclick="showCapacitacion()">Capacitación ISO 9001</button>
+  </div>
+
+  <div id="registro-empresa" style="display:none;">
+    <h2>REGISTRO ISO</h2>
+    <form id="empresa-form">
+      <input type="text" name="razon_social" placeholder="Razon Social" required><br>
+      <input type="text" name="nit" placeholder="NIT" required><br>
+      <input type="text" name="representante_legal" placeholder="Representante Legal" required><br>
+      <input type="text" name="sector_economico" placeholder="Sector Económico" required><br>
+      <input type="text" name="tipo_empresa" placeholder="Tipo de empresa" required><br>
+      <input type="text" name="direccion" placeholder="Dirección" required><br>
+      <input type="text" name="telefonos" placeholder="Teléfonos" required><br>
+      <input type="number" name="num_empleados" placeholder="Número de Empleados" required><br>
+      <input type="email" name="email" placeholder="E-mail" required><br>
+      <input type="text" name="web" placeholder="WEB"><br>
+      <input type="text" name="facebook" placeholder="Facebook"><br>
+      <input type="text" name="instagram" placeholder="Instagram"><br>
+      <input type="text" name="tiktok" placeholder="Tiktok"><br>
+      <button type="submit">Guardar</button>
+      <button type="button" onclick="showMain()">Regresar</button>
+    </form>
+    <div id="empresa-success" style="color:green;display:none;"></div>
+  </div>
+
+  <div id="capacitacion" style="display:none;">
+    <h2>CAPACITACIÓN ISO 9001</h2>
+    <button>OBJETIVOS</button>
+    <button>BENEFICIOS</button>
+    <button>CICLO PHVA</button>
+    <button>ORGANIZACIÓN</button>
+    <button>LIDERAZGO</button>
+    <button>PLANIFICACIÓN</button>
+    <button>APOYO</button>
+    <button>OPERACIÓN</button>
+    <button>DESEMPEÑO</button>
+    <button>MEJORA</button>
+    <button>AUDITORÍA</button>
+    <button type="button" onclick="showMain()">Regresar</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
